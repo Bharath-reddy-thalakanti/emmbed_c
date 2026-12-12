@@ -1,0 +1,12 @@
+07:38:19 **** Rebuild of configuration Debug for project ASCII ****
+Info: Configuration "Debug" uses tool-chain "MinGW GCC" that is unsupported on this system, attempting to build anyway.
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o ASCII.o "..\\ASCII.c" 
+Cannot run program "gcc": Launching failed
+
+Error: Program "gcc" not found in PATH
+PATH=[C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin;C:\Users\91798\Downloads\CTOOLS\CTOOLS\bin;C:\Users\91798\Downloads\CTOOLS\CTOOLS\usr\bin;C:/ST/STM32CubeIDE_2.3.0/STM32CubeIDE//plugins/com.st.stm32cube.ide.jre.win64_3.4.400.202609081039/jre/bin/server;C:/ST/STM32CubeIDE_2.3.0/STM32CubeIDE//plugins/com.st.stm32cube.ide.jre.win64_3.4.400.202609081039/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Microchip\xc8\v3.10\bin;C:\Program Files (x86)\PuTTY\;C:\Users\91798\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\91798\AppData\Local\Programs\Python\Python314\;C:\Users\91798\AppData\Local\Microsoft\WindowsApps;C:\Users\91798\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;C:\Users\91798\AppData\Roaming\npm;C:\Program Files\nodejs;;C:\ST\STM32CubeIDE_2.3.0\STM32CubeIDE]
+
+
+07:38:20 Build Finished. 0 errors, 0 warnings. (took 275ms)
+
